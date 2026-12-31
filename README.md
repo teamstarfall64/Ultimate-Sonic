@@ -1,5 +1,6 @@
 # [CS] Ultimate Sonic Moveset 
-This demo has a complete base of the Sonic Moveset that will be found in the release version of the mod, it also includes seven palettes in the character select menu
+The only released version of the mod as of now is the first demo, here is some information about it:
+
 # Controls
 A - Jump
 
