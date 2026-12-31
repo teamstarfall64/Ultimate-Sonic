@@ -1,5 +1,5 @@
-# Ultimate-Sonic
-THis demo has a complete base of the Sonic Moveset that will be found in the release version of the mod, it also includes seven palettes in the character select menu
+# Ultimate Sonic Moveset SM64 Coop DX
+This demo has a complete base of the Sonic Moveset that will be found in the release version of the mod, it also includes seven palettes in the character select menu
 # Controls
 A - Jump
 
@@ -18,6 +18,11 @@ A - Air dash (when no enemies near)
 Z + B - Spindash (when still)
 
 B - Punch/Grab (when still)
+
+# - Health options and personal ring Counter
+In the mod menu, you can choose between the original health system of the game, or losing rings when you get hit
+
+The personal ring counter´s purpose is so you can lose rings without affecting the stage´s coin counter, making it possible to collect the 100 coin stars even if you get hit in the process
 
 # Underwater
 You can jump infinitely to swim up
