@@ -19,7 +19,7 @@ Z + B - Spindash (when still)
 
 B - Punch/Grab (when still)
 
-# - Health options and personal ring Counter
+# Health options and personal ring ounter
 In the mod menu, you can choose between the original health system of the game, or losing rings when you get hit
 
 The personal ring counter´s purpose is so you can lose rings without affecting the stage´s coin counter, making it possible to collect the 100 coin stars even if you get hit in the process
